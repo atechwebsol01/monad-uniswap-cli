@@ -1,0 +1,21 @@
+{
+  "name": "monad-uniswap-cli",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node monad-uniswap-cli.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.9.0",
+    "chalk": "^4.1.2",
+    "commander": "^13.1.0",
+    "ethers": "^5.7.2",
+    "figlet": "^1.8.1",
+    "inquirer": "^8.2.5",
+    "ora": "^5.4.1"
+  }
+}
